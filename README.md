@@ -6,4 +6,4 @@ based on:
 Arkin E.M., Chew L.P., Huttenlocher D.P., Kedem K., Mitchell J.S.B. (1991), "An Efficiently Computable Metric for Comparing Polygonal Shapes"
 
 for more information about the algorithm, please visit:
-https://sites.google.com/site/turningfunctions/
+[https://sites.google.com/site/turningfunctions/](https://matanw.wordpress.com/2022/11/24/shape-comparison-using-turning-functions/)
